@@ -8,3 +8,5 @@ Add Student : https://github.com/vikassappadlavar2005-svg/Hostel-Management-Syst
 Room Management : https://github.com/vikassappadlavar2005-svg/Hostel-Management-System/blob/main/HostelManagementSystem/images/image4.png
 
 Fee Management : https://github.com/vikassappadlavar2005-svg/Hostel-Management-System/blob/main/HostelManagementSystem/images/image5.png
+
+Report : https://github.com/vikassappadlavar2005-svg/Hostel-Management-System/blob/main/HostelManagementSystem/images/image6.png
